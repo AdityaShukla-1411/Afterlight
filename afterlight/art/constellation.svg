@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none">
+  <defs><radialGradient id="halo"><stop stop-color="#fff3d4"/><stop offset=".25" stop-color="#d5e3ff" stop-opacity=".55"/><stop offset="1" stop-color="#b6d2ff" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="560" rx="26" fill="#0b1223"/>
+  <g stroke="#91a8ce" stroke-opacity=".24" stroke-width="1.5">
+    <path d="M120 330 240 245 335 305 470 170 590 230 690 110 780 185 720 350 585 425 470 370 335 305" stroke-dasharray="4 9"/>
+    <path d="M240 245 270 420 470 370 590 230" stroke-dasharray="2 10"/>
+  </g>
+  <g fill="#dce7ff" opacity=".6">
+    <circle cx="75" cy="95" r="1.6"/><circle cx="155" cy="165" r="1.2"/><circle cx="385" cy="105" r="1.4"/><circle cx="555" cy="90" r="1"/><circle cx="810" cy="75" r="1.5"/><circle cx="835" cy="300" r="1.2"/><circle cx="120" cy="470" r="1.4"/><circle cx="350" cy="495" r="1.1"/><circle cx="660" cy="495" r="1.5"/>
+  </g>
+  <circle cx="240" cy="245" r="46" fill="url(#halo)"/><circle cx="240" cy="245" r="5.5" fill="#fff5dc"/>
+  <circle cx="335" cy="305" r="24" fill="url(#halo)"/><circle cx="335" cy="305" r="3.5" fill="#e4edff"/>
+  <circle cx="470" cy="170" r="32" fill="url(#halo)"/><circle cx="470" cy="170" r="4.5" fill="#fff4df"/>
+  <circle cx="590" cy="230" r="24" fill="url(#halo)"/><circle cx="590" cy="230" r="3.5" fill="#d9e8ff"/>
+  <circle cx="690" cy="110" r="32" fill="url(#halo)"/><circle cx="690" cy="110" r="4.5" fill="#fff0d1"/>
+  <circle cx="720" cy="350" r="54" fill="url(#halo)"/><circle cx="720" cy="350" r="6" fill="#fff5dc"/>
+  <circle cx="470" cy="370" r="20" fill="url(#halo)"/><circle cx="470" cy="370" r="3" fill="#e2edff"/>
+  <text x="254" y="230" fill="#f3e2bd" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">MIRZAM</text>
+  <text x="734" y="343" fill="#f3e2bd" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">SIRIUS</text>
+  <text x="55" y="520" fill="#8290a8" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">CANIS MAJOR · SCHEMATIC VIEW</text>
+</svg>
